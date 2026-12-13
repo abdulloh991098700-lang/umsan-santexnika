@@ -9,7 +9,6 @@ import {
   MapPin,
   Phone,
   Send,
-  Instagram,
   Lock,
   Unlock,
   X,
